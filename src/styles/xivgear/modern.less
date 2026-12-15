@@ -1,0 +1,31 @@
+:root {
+	--default-table-bg-color: #24242c;
+	--table-bg-color: var(--default-table-bg-color);
+	--table-extra-padding: 10px;
+	--optional-border-radius: 10px;
+	--box-shadow: 0 3px 8px rgb(0 0 0 / 45%);
+}
+
+table {
+	border-radius: var(--optional-border-radius);
+	padding: var(--table-extra-padding);
+	background-color: var(--table-bg-color);
+}
+
+#blog-post-list {
+	li {
+		border: 0;
+		border-radius: var(--optional-border-radius);
+		background-color: var(--table-bg-color);
+		.shadow();
+
+		img {
+			border-radius: var(--optional-border-radius);
+			transition: box-shadow 0.2s ease;
+		}
+
+		a:hover img {
+			.shadow-big();
+		}
+	}
+}
