@@ -40,21 +40,29 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 						max-width: 100%;
 						margin: auto;
 						padding: 1em;
-						color: rgb(var(--gray-dark));
+						color: var(--fg-color);
 
 						> p { margin-bottom: 1.25em; }
 
 						.title {
 							margin-bottom: 1em;
 							padding: 1em 0;
-							text-align: center;
+							text-align: left;
 							line-height: 1.2;
 
-							h1 { margin: 0 0 0.5em; }
+							h1 {
+								margin: 0 0 0.5em;
+								text-align: left;
+							}
+
+							hr { clear: both; }
 
 							.date {
+								float: right;
 								margin-bottom: 0.5em;
-								color: rgb(var(--gray));
+								color: var(--fg-color);
+								opacity: 0.8;
+								text-align: right;
 
 								.last-updated-on { font-style: italic; }
 							}
@@ -83,7 +91,6 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 							)}
 						</div>
 						<h1>{title}</h1>
-						<hr />
 					</div>
 					<slot />
 				</div>

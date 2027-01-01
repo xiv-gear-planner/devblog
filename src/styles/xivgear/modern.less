@@ -12,20 +12,22 @@ table {
 	background-color: var(--table-bg-color);
 }
 
-#blog-post-list {
-	li {
-		border: 0;
-		border-radius: var(--optional-border-radius);
-		background-color: var(--table-bg-color);
-		.shadow();
+#blog-post-list li,
+.intro {
+	border: 0;
+	border-radius: var(--optional-border-radius);
+	background-color: var(--table-bg-color);
+	.shadow();
+}
 
-		img {
-			border-radius: var(--optional-border-radius);
-			transition: box-shadow 0.2s ease;
-		}
+#blog-post-list li {
+	transition: background-color 0.1s ease-out;
 
-		a:hover img {
-			.shadow-big();
-		}
+	&:hover {
+		background-color: var(--table-bg-color-hover);
 	}
+}
+
+#blog-post-list li img {
+	border-radius: var(--optional-border-radius);
 }
